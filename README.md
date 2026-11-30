@@ -3,6 +3,8 @@
 **Control your Mac with hand gestures through the webcam.** A native Swift 6 / SwiftUI app that uses Apple's
 Vision framework to track your hand and turns gestures into cursor movement, clicks, scrolling and desktop switching.
 
+**Built with:** Swift 6 · SwiftUI · Vision · AVFoundation · CoreGraphics (CGEvent) · XcodeGen
+
 ## Gestures
 
 | Gesture | Action |
