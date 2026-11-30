@@ -1,0 +1,496 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		04BE1BF743C85BD9CC59D91D /* HandTrackingResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86032352CDDE6B9DA3DECD5B /* HandTrackingResult.swift */; };
+		07AFC336AFEBFF02DEE8B891 /* DesktopSwitcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D4AFF0DC626DDB1B3B6323D /* DesktopSwitcher.swift */; };
+		0B359ABE915026EC180C410E /* CameraFrame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32336B835EF3C0BED91F5C60 /* CameraFrame.swift */; };
+		116E37A6A5CC3D3B325FDE63 /* GestureRecognizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 978967CBC2F5D40574408F6B /* GestureRecognizer.swift */; };
+		1443862FF124CB4DE964FBD5 /* GestureConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02DC4B93211D6ACC9D450BC1 /* GestureConfig.swift */; };
+		1EEC850DFA34669EE30F9F16 /* CoordinateMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AB580E3039608593F7ECF3D /* CoordinateMapper.swift */; };
+		2E4C4A9EBB0DBF37499B4818 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6BE8253B139C3ADD4F371C5 /* AppState.swift */; };
+		30D83EFC67D3206814F95BD6 /* CursorController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E35E225A9D33A0C77216F678 /* CursorController.swift */; };
+		35413922A5F45DD7F432147D /* AccessibilityPermission.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1A717751A7C51DE0F793AA0 /* AccessibilityPermission.swift */; };
+		3C340898E57FF6C86833A0F0 /* GestureType.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6868021A853B79EE129D830 /* GestureType.swift */; };
+		3C8375A408E68FE90730155B /* ScrollController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA459552F5FB105F5F193E1B /* ScrollController.swift */; };
+		42FD047D9D337DF0C3BAFD53 /* TrackingOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B963CB495A81E34E43B5357 /* TrackingOverlay.swift */; };
+		4BFF193E7FC892F406AAC9CA /* CameraPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8317FF100E0AF36361C3138E /* CameraPreview.swift */; };
+		6559B80A7500753C344B37EA /* ControlBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 282F9FFEBF76172276286A4B /* ControlBar.swift */; };
+		6647986015B751D723A23334 /* MouseController.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECA8EE264450E5A8F32238ED /* MouseController.swift */; };
+		6E8628C1A33B2822AC200471 /* OneEuroFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB07753DADF92D235ADE35F9 /* OneEuroFilter.swift */; };
+		8BE12A662AE59B21764A8D72 /* CameraManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C78A54D27496DFC047CA6D2D /* CameraManager.swift */; };
+		9113BF2A992D6BE5132AFD18 /* ControlPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = B82CB6174F5C0942FCBE0705 /* ControlPipeline.swift */; };
+		A3805754020B2455EE9AEF2B /* HandControlApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8043E312572C425510C2F296 /* HandControlApp.swift */; };
+		A7B0D2009E527EAFE5B7DABB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 50A09B242F420B290439BC91 /* Assets.xcassets */; };
+		B5522FC0220796D1706CC8B6 /* HandLandmarks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B1CC348833916A91C09B478 /* HandLandmarks.swift */; };
+		B9A76F66074440F3EA3411F1 /* ScreenBounds.swift in Sources */ = {isa = PBXBuildFile; fileRef = 178BF027CD6130EA25351526 /* ScreenBounds.swift */; };
+		BFCB882A7A22B913D9B7745D /* MotionController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78F9A5E33850EF2ED39189E4 /* MotionController.swift */; };
+		CA589C7098AC2F32F828F3CC /* HandTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62BA2C371F1C2C68E92A26E4 /* HandTracker.swift */; };
+		DE0F396A98516E4E1227C693 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B127DC9055615A4BDBF8D8DA /* DashboardView.swift */; };
+		EFF80C701B0BD62309ADEB73 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27FE9F5C60B5531A9C5B46A5 /* SettingsView.swift */; };
+		F3257E672B93E14AE6AE5AC6 /* KeyShortcut.swift in Sources */ = {isa = PBXBuildFile; fileRef = 884C8928E8659B8728D298A2 /* KeyShortcut.swift */; };
+		F3C3D1AA67AABD52A9C71E6E /* KeyboardController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 684F8B1B405170880A0DE732 /* KeyboardController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		02DC4B93211D6ACC9D450BC1 /* GestureConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GestureConfig.swift; sourceTree = "<group>"; };
+		0745E6A168FBC26860B86F07 /* HandControl.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = HandControl.entitlements; sourceTree = "<group>"; };
+		178BF027CD6130EA25351526 /* ScreenBounds.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenBounds.swift; sourceTree = "<group>"; };
+		27FE9F5C60B5531A9C5B46A5 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		282F9FFEBF76172276286A4B /* ControlBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlBar.swift; sourceTree = "<group>"; };
+		2B1CC348833916A91C09B478 /* HandLandmarks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandLandmarks.swift; sourceTree = "<group>"; };
+		32336B835EF3C0BED91F5C60 /* CameraFrame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraFrame.swift; sourceTree = "<group>"; };
+		4AB580E3039608593F7ECF3D /* CoordinateMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoordinateMapper.swift; sourceTree = "<group>"; };
+		50A09B242F420B290439BC91 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		62BA2C371F1C2C68E92A26E4 /* HandTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandTracker.swift; sourceTree = "<group>"; };
+		684F8B1B405170880A0DE732 /* KeyboardController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardController.swift; sourceTree = "<group>"; };
+		78F9A5E33850EF2ED39189E4 /* MotionController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionController.swift; sourceTree = "<group>"; };
+		7B963CB495A81E34E43B5357 /* TrackingOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackingOverlay.swift; sourceTree = "<group>"; };
+		8043E312572C425510C2F296 /* HandControlApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandControlApp.swift; sourceTree = "<group>"; };
+		8317FF100E0AF36361C3138E /* CameraPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPreview.swift; sourceTree = "<group>"; };
+		86032352CDDE6B9DA3DECD5B /* HandTrackingResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandTrackingResult.swift; sourceTree = "<group>"; };
+		884C8928E8659B8728D298A2 /* KeyShortcut.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyShortcut.swift; sourceTree = "<group>"; };
+		978967CBC2F5D40574408F6B /* GestureRecognizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GestureRecognizer.swift; sourceTree = "<group>"; };
+		9D4AFF0DC626DDB1B3B6323D /* DesktopSwitcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopSwitcher.swift; sourceTree = "<group>"; };
+		AA459552F5FB105F5F193E1B /* ScrollController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScrollController.swift; sourceTree = "<group>"; };
+		AE4AFC355A5C354671B9C176 /* HandControl.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HandControl.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B127DC9055615A4BDBF8D8DA /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		B1A717751A7C51DE0F793AA0 /* AccessibilityPermission.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessibilityPermission.swift; sourceTree = "<group>"; };
+		B82CB6174F5C0942FCBE0705 /* ControlPipeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlPipeline.swift; sourceTree = "<group>"; };
+		BB07753DADF92D235ADE35F9 /* OneEuroFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OneEuroFilter.swift; sourceTree = "<group>"; };
+		C6868021A853B79EE129D830 /* GestureType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GestureType.swift; sourceTree = "<group>"; };
+		C78A54D27496DFC047CA6D2D /* CameraManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraManager.swift; sourceTree = "<group>"; };
+		D6BE8253B139C3ADD4F371C5 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		E35E225A9D33A0C77216F678 /* CursorController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CursorController.swift; sourceTree = "<group>"; };
+		ECA8EE264450E5A8F32238ED /* MouseController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MouseController.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		02FB9C2F422C16849C7073B5 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				D6BE8253B139C3ADD4F371C5 /* AppState.swift */,
+				B82CB6174F5C0942FCBE0705 /* ControlPipeline.swift */,
+				8043E312572C425510C2F296 /* HandControlApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		135C7833BFA6F62C2CCA6949 /* HandControl */ = {
+			isa = PBXGroup;
+			children = (
+				0745E6A168FBC26860B86F07 /* HandControl.entitlements */,
+				02FB9C2F422C16849C7073B5 /* App */,
+				90180738290031149B0BAB9E /* Camera */,
+				CF146A0940DCA694B9244EC7 /* Desktop */,
+				525754C081EFEA40A874C854 /* Geometry */,
+				986EAF2B0F57DE4C752546E6 /* Gestures */,
+				86499D597E6AD5E5F1930A07 /* Motion */,
+				3425F3D9385BC0FC138B38F2 /* Resources */,
+				B587C11CC559435FD13DE658 /* Tracking */,
+				F4822A9DB44CBD99A49148FB /* UI */,
+			);
+			path = HandControl;
+			sourceTree = "<group>";
+		};
+		3425F3D9385BC0FC138B38F2 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				50A09B242F420B290439BC91 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		525754C081EFEA40A874C854 /* Geometry */ = {
+			isa = PBXGroup;
+			children = (
+				4AB580E3039608593F7ECF3D /* CoordinateMapper.swift */,
+				178BF027CD6130EA25351526 /* ScreenBounds.swift */,
+			);
+			path = Geometry;
+			sourceTree = "<group>";
+		};
+		7FD8E3E82861C542B21AE7C0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AE4AFC355A5C354671B9C176 /* HandControl.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		86499D597E6AD5E5F1930A07 /* Motion */ = {
+			isa = PBXGroup;
+			children = (
+				78F9A5E33850EF2ED39189E4 /* MotionController.swift */,
+				BB07753DADF92D235ADE35F9 /* OneEuroFilter.swift */,
+			);
+			path = Motion;
+			sourceTree = "<group>";
+		};
+		90180738290031149B0BAB9E /* Camera */ = {
+			isa = PBXGroup;
+			children = (
+				32336B835EF3C0BED91F5C60 /* CameraFrame.swift */,
+				C78A54D27496DFC047CA6D2D /* CameraManager.swift */,
+			);
+			path = Camera;
+			sourceTree = "<group>";
+		};
+		986EAF2B0F57DE4C752546E6 /* Gestures */ = {
+			isa = PBXGroup;
+			children = (
+				02DC4B93211D6ACC9D450BC1 /* GestureConfig.swift */,
+				978967CBC2F5D40574408F6B /* GestureRecognizer.swift */,
+				C6868021A853B79EE129D830 /* GestureType.swift */,
+			);
+			path = Gestures;
+			sourceTree = "<group>";
+		};
+		9B47F3078B1D205354C2B3B4 = {
+			isa = PBXGroup;
+			children = (
+				135C7833BFA6F62C2CCA6949 /* HandControl */,
+				7FD8E3E82861C542B21AE7C0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B587C11CC559435FD13DE658 /* Tracking */ = {
+			isa = PBXGroup;
+			children = (
+				2B1CC348833916A91C09B478 /* HandLandmarks.swift */,
+				62BA2C371F1C2C68E92A26E4 /* HandTracker.swift */,
+				86032352CDDE6B9DA3DECD5B /* HandTrackingResult.swift */,
+			);
+			path = Tracking;
+			sourceTree = "<group>";
+		};
+		CF146A0940DCA694B9244EC7 /* Desktop */ = {
+			isa = PBXGroup;
+			children = (
+				B1A717751A7C51DE0F793AA0 /* AccessibilityPermission.swift */,
+				E35E225A9D33A0C77216F678 /* CursorController.swift */,
+				9D4AFF0DC626DDB1B3B6323D /* DesktopSwitcher.swift */,
+				684F8B1B405170880A0DE732 /* KeyboardController.swift */,
+				884C8928E8659B8728D298A2 /* KeyShortcut.swift */,
+				ECA8EE264450E5A8F32238ED /* MouseController.swift */,
+				AA459552F5FB105F5F193E1B /* ScrollController.swift */,
+			);
+			path = Desktop;
+			sourceTree = "<group>";
+		};
+		F4822A9DB44CBD99A49148FB /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				8317FF100E0AF36361C3138E /* CameraPreview.swift */,
+				282F9FFEBF76172276286A4B /* ControlBar.swift */,
+				B127DC9055615A4BDBF8D8DA /* DashboardView.swift */,
+				27FE9F5C60B5531A9C5B46A5 /* SettingsView.swift */,
+				7B963CB495A81E34E43B5357 /* TrackingOverlay.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		37706A9589F2BED35FE7FF01 /* HandControl */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4094D480E1A9960AE57A1D3A /* Build configuration list for PBXNativeTarget "HandControl" */;
+			buildPhases = (
+				EFD8F9A40876AF4B3B6AB3E1 /* Sources */,
+				6CF60C3854CBB40B77C263A8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HandControl;
+			packageProductDependencies = (
+			);
+			productName = HandControl;
+			productReference = AE4AFC355A5C354671B9C176 /* HandControl.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DB2CEC0867BEFA5AF7EF0B19 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					37706A9589F2BED35FE7FF01 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 93E22C2339633BAB07D3DD19 /* Build configuration list for PBXProject "HandControl" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 9B47F3078B1D205354C2B3B4;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7FD8E3E82861C542B21AE7C0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				37706A9589F2BED35FE7FF01 /* HandControl */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6CF60C3854CBB40B77C263A8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A7B0D2009E527EAFE5B7DABB /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EFD8F9A40876AF4B3B6AB3E1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				35413922A5F45DD7F432147D /* AccessibilityPermission.swift in Sources */,
+				2E4C4A9EBB0DBF37499B4818 /* AppState.swift in Sources */,
+				0B359ABE915026EC180C410E /* CameraFrame.swift in Sources */,
+				8BE12A662AE59B21764A8D72 /* CameraManager.swift in Sources */,
+				4BFF193E7FC892F406AAC9CA /* CameraPreview.swift in Sources */,
+				6559B80A7500753C344B37EA /* ControlBar.swift in Sources */,
+				9113BF2A992D6BE5132AFD18 /* ControlPipeline.swift in Sources */,
+				1EEC850DFA34669EE30F9F16 /* CoordinateMapper.swift in Sources */,
+				30D83EFC67D3206814F95BD6 /* CursorController.swift in Sources */,
+				DE0F396A98516E4E1227C693 /* DashboardView.swift in Sources */,
+				07AFC336AFEBFF02DEE8B891 /* DesktopSwitcher.swift in Sources */,
+				1443862FF124CB4DE964FBD5 /* GestureConfig.swift in Sources */,
+				116E37A6A5CC3D3B325FDE63 /* GestureRecognizer.swift in Sources */,
+				3C340898E57FF6C86833A0F0 /* GestureType.swift in Sources */,
+				A3805754020B2455EE9AEF2B /* HandControlApp.swift in Sources */,
+				B5522FC0220796D1706CC8B6 /* HandLandmarks.swift in Sources */,
+				CA589C7098AC2F32F828F3CC /* HandTracker.swift in Sources */,
+				04BE1BF743C85BD9CC59D91D /* HandTrackingResult.swift in Sources */,
+				F3257E672B93E14AE6AE5AC6 /* KeyShortcut.swift in Sources */,
+				F3C3D1AA67AABD52A9C71E6E /* KeyboardController.swift in Sources */,
+				BFCB882A7A22B913D9B7745D /* MotionController.swift in Sources */,
+				6647986015B751D723A23334 /* MouseController.swift in Sources */,
+				6E8628C1A33B2822AC200471 /* OneEuroFilter.swift in Sources */,
+				B9A76F66074440F3EA3411F1 /* ScreenBounds.swift in Sources */,
+				3C8375A408E68FE90730155B /* ScrollController.swift in Sources */,
+				EFF80C701B0BD62309ADEB73 /* SettingsView.swift in Sources */,
+				42FD047D9D337DF0C3BAFD53 /* TrackingOverlay.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		3AA2E13E94328D9C92EC9445 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		A8008198854C625CFA35DE0A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		B38233EE2B98E68942830BBC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CODE_SIGN_ENTITLEMENTS = HandControl/HandControl.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSCameraUsageDescription = "HandControl uses the camera to track your hand.";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.michaelgalindez.HandControl;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		F7E7D4BD817CE8B3C3E6F54A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CODE_SIGN_ENTITLEMENTS = HandControl/HandControl.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSCameraUsageDescription = "HandControl uses the camera to track your hand.";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.michaelgalindez.HandControl;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4094D480E1A9960AE57A1D3A /* Build configuration list for PBXNativeTarget "HandControl" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B38233EE2B98E68942830BBC /* Debug */,
+				F7E7D4BD817CE8B3C3E6F54A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		93E22C2339633BAB07D3DD19 /* Build configuration list for PBXProject "HandControl" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A8008198854C625CFA35DE0A /* Debug */,
+				3AA2E13E94328D9C92EC9445 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DB2CEC0867BEFA5AF7EF0B19 /* Project object */;
+}

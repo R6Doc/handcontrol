@@ -1,0 +1,29 @@
+name: HandControl
+options:
+  bundleIdPrefix: com.michaelgalindez
+  deploymentTarget:
+    macOS: "14.0"
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    MARKETING_VERSION: "0.1"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  HandControl:
+    type: application
+    platform: macOS
+    sources: [HandControl]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.michaelgalindez.HandControl
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_NSCameraUsageDescription: HandControl uses the camera to track your hand.
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+        INFOPLIST_KEY_NSPrincipalClass: NSApplication
+        CODE_SIGN_ENTITLEMENTS: HandControl/HandControl.entitlements
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_IDENTITY: "-"
+        ENABLE_HARDENED_RUNTIME: YES
+        ENABLE_APP_SANDBOX: NO   # Phase 2 needs Accessibility, which the sandbox blocks
+        ASSETCATALOG_COMPILER_APPICON_NAME: ""
